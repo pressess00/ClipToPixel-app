@@ -47,6 +47,20 @@ Przyciski i motywy zmieniasz w programie, który otwiera ikona ClipToPixel na pu
 
 Gdy uruchomisz grę lub program, mały ekran sam pokaże jego ikonę i nazwę. Temperatura jest po lewej, ikona po prawej. Na Steam Decku działa to z grami ze Steama i z oknami w trybie pulpitu.
 
+### Muzyka
+
+![Sześć grafik do muzyki](muzyka.png)
+
+Gdy gra muzyka, mały ekran sam pokazuje grafikę w jej rytmie i w kolorach okładki, z tytułem i wykonawcą.
+
+| Dotyk | Co robi |
+| --- | --- |
+| Stuknięcie | następna z 6 grafik |
+| Dwa szybkie stuknięcia | pauza, kolejne dwa: graj dalej |
+| Przytrzymanie 1 s | przyciski |
+
+Program do muzyki wybierasz przyciskiem „Muzyka…”, albo zostawiasz „Dowolny, który akurat gra”. Dźwięk służy tylko do poruszania grafiką: nie jest nagrywany ani nigdzie wysyłany. Grafikę możesz tam też wyłączyć.
+
 ### Gdy duży ekran zgaśnie
 
 Mały pokazuje wtedy tylko godzinę, przygaszoną i na czarnym tle. W programie wybierzesz zegar cyfrowy albo analogowy oraz kolor: jak motyw (w Matriksie zielony) albo własny.
