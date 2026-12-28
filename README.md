@@ -67,7 +67,7 @@ Program do muzyki wybierasz przyciskiem „Muzyka…”, albo zostawiasz „Dowo
 
 ![Licznik klatek, pobieranie i mikrofon](dodatki.png)
 
-- **Licznik klatek (FPS)** pokazuje się sam w grze. Na Windowsie trzeba raz kliknąć „Gry i Discord…”, „Pozwól liczyć klatki”, a potem wylogować się i zalogować. Jeśli działa RivaTuner, licznik bierze klatki od niego i zgoda nie jest potrzebna. Na Steam Decku w trybie gry działa sam. Na pulpicie trzeba raz kliknąć „Licz klatki na pulpicie” w oknie ClipToPixel: Steam uruchomi się jeszcze raz, a klatki policzy MangoHud. Działa z większością gier, ale nie z każdą.
+- **Licznik klatek (FPS)** pokazuje się sam w grze. Na Windowsie trzeba raz kliknąć „Gry i Discord…”, „Pozwól liczyć klatki”, a potem wylogować się i zalogować. Jeśli działa RivaTuner, licznik bierze klatki od niego i zgoda nie jest potrzebna. Na Steam Decku działa sam, w trybie gry i na pulpicie, i niczego nie dokłada do gry.
 - **Pobieranie ze Steam** pokazuje się samo. Steam nie podaje postępu innym programom, więc procent jest przybliżony.
 - **Discord** pokazuje mikrofon, gdy jesteś w rozmowie, i imiona osób, które właśnie mówią. Dotknięcie mikrofonu wycisza i włącza. Raz trzeba połączyć konto, kroki są w „Gry i Discord…”. Działa z programem Discord, nie ze stroną w przeglądarce. Gdy zamkniesz ClipToPixel, Discord wraca do poprzedniego ustawienia mikrofonu.
 
