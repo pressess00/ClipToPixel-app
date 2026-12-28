@@ -43,6 +43,12 @@ System raz poprosi o hasło, żeby dopuścić program do portu USB.
 
 Przyciski i motywy zmieniasz w programie, który otwiera ikona ClipToPixel na pulpicie. Każdą zmianę przycisków można cofnąć.
 
+### Gdy duży ekran zgaśnie
+
+Mały pokazuje wtedy tylko godzinę, przygaszoną i na czarnym tle. W programie wybierzesz zegar cyfrowy albo analogowy oraz kolor: jak motyw (w Matriksie zielony) albo własny.
+
+Dotknięcie zapala duży ekran. Uśpiony komputer też obudzi, jeśli podczas snu nie odcina prądu od USB i pozwala budzić się klawiaturą.
+
 ## Budowa ekranu
 
 Potrzebne są RP2040-Zero i ekran Waveshare 3,5" RPi LCD (A).

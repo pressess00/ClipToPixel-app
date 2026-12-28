@@ -1,6 +1,6 @@
 {
-  "wersja": "4.1",
-  "windows_sha256": "fbfa12c262023ff0634391d5dc31de132650cc18a64c306283b76c74fa298120",
-  "steamos_sha256": "8319ec6f01e189e8c4c1627bde3f41b0262fa4eed9b7d102ab72dff003b6f4a9",
-  "plytka_sha256": "d617e0791adcf1d4cebc93f11d14dca20848f78a6a46f11a1f3888905dc6d29a"
+  "wersja": "4.2",
+  "windows_sha256": "c6fa9e310c58c3ce4b2c44ff2ee1f90c1cddf6110183e0cc0c9739f4ddf766cb",
+  "steamos_sha256": "0c3f76deb942b7d7ae4c0011f1eaaeaeb3e1e04eff546979953dfa570e71b68c",
+  "plytka_sha256": "63ee2c16cc8f914d208eb83e99205f4e29b2e0e9670c1da60eaa4a517b44c783"
 }
