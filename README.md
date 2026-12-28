@@ -43,11 +43,15 @@ System raz poprosi o hasło, żeby dopuścić program do portu USB.
 
 Przyciski i motywy zmieniasz w programie, który otwiera ikona ClipToPixel na pulpicie. Każdą zmianę przycisków można cofnąć.
 
+### Ikona gry albo programu
+
+Gdy uruchomisz grę lub program, mały ekran sam pokaże jego ikonę i nazwę. Temperatura jest po lewej, ikona po prawej. Na Steam Decku działa to z grami ze Steama i z oknami w trybie pulpitu.
+
 ### Gdy duży ekran zgaśnie
 
 Mały pokazuje wtedy tylko godzinę, przygaszoną i na czarnym tle. W programie wybierzesz zegar cyfrowy albo analogowy oraz kolor: jak motyw (w Matriksie zielony) albo własny.
 
-Dotknięcie zapala duży ekran. Uśpiony komputer też obudzi, jeśli podczas snu nie odcina prądu od USB i pozwala budzić się klawiaturą.
+Przytrzymanie palca przez pół sekundy zapala duży ekran, a krótkie dotknięcie nic nie robi. Uśpiony komputer też obudzi, jeśli podczas snu nie odcina prądu od USB i pozwala budzić się klawiaturą.
 
 ## Budowa ekranu
 
