@@ -57,9 +57,19 @@ Gdy gra muzyka, mały ekran sam pokazuje grafikę w jej rytmie i w kolorach okł
 | --- | --- |
 | Stuknięcie | następna z 6 grafik |
 | Dwa szybkie stuknięcia | pauza, kolejne dwa: graj dalej |
+| Przesunięcie w bok | następny albo poprzedni utwór |
+| Przesunięcie w górę i w dół | głośność |
 | Przytrzymanie 1 s | przyciski |
 
 Program do muzyki wybierasz przyciskiem „Muzyka…”, albo zostawiasz „Dowolny, który akurat gra”. Dźwięk służy tylko do poruszania grafiką: nie jest nagrywany ani nigdzie wysyłany. Grafikę możesz tam też wyłączyć.
+
+### Gry, Steam i Discord
+
+![Licznik klatek, pobieranie i mikrofon](dodatki.png)
+
+- **Licznik klatek (FPS)** pokazuje się sam w grze. Na Windowsie trzeba raz kliknąć „Gry i Discord…”, „Pozwól liczyć klatki”, a potem wylogować się i zalogować. Jeśli działa RivaTuner, licznik bierze klatki od niego i zgoda nie jest potrzebna. Na Steam Decku działa w trybie gry, na pulpicie nie.
+- **Pobieranie ze Steam** pokazuje się samo. Steam nie podaje postępu innym programom, więc procent jest przybliżony.
+- **Discord** pokazuje mikrofon, gdy jesteś w rozmowie, i imiona osób, które właśnie mówią. Dotknięcie mikrofonu wycisza i włącza. Raz trzeba połączyć konto, kroki są w „Gry i Discord…”. Działa z programem Discord, nie ze stroną w przeglądarce. Gdy zamkniesz ClipToPixel, Discord wraca do poprzedniego ustawienia mikrofonu.
 
 ### Gdy duży ekran zgaśnie
 
