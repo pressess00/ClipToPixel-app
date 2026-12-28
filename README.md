@@ -6,11 +6,20 @@ Mały ekran dotykowy obok monitora: temperatura, obciążenie, zegar, motywy i p
 
 ## Instalacja
 
-Podłącz ekran. Jeśli komputer go jeszcze nie zna, po kilkunastu sekundach pokaże się pendrive **CLIPTOPIXEL**. Otwórz go i kliknij plik dla swojego systemu. Gdy program już działa, pendrive się nie pokazuje.
+**1. Podłącz ekran do komputera.** Sam powie, co dalej: pokaże się dysk **CLIPTOPIXEL**.
 
-**Windows 10 i 11:** pobierz [ClipToPixel.exe](https://github.com/pressess00/ClipToPixel-app/raw/main/pobierz/ClipToPixel.exe) i uruchom. Windows może ostrzec przed nieznanym wydawcą, bo program nie ma płatnego podpisu.
+**2. Otwórz ten dysk i kliknij `KLIKNIJ MNIE - Windows`.** Gotowe.
 
-**Steam Deck (SteamOS):** w trybie pulpitu otwórz Konsole i wklej:
+Program sam się zainstaluje, w razie potrzeby zaktualizuje ekran i poprowadzi przez resztę. Na górze okna zawsze jest jeden następny krok.
+
+<details><summary>Nie widzę dysku albo wolę pobrać ręcznie</summary>
+
+Pobierz [ClipToPixel.exe](https://github.com/pressess00/ClipToPixel-app/raw/main/pobierz/ClipToPixel.exe) i uruchom. Jeśli Windows ostrzeże przed nieznanym wydawcą, kliknij „Więcej informacji” i „Uruchom mimo to”. Program nie ma płatnego podpisu, stąd to ostrzeżenie.
+</details>
+
+### Steam Deck
+
+W trybie pulpitu otwórz program **Konsole**, wklej tę linię i naciśnij Enter:
 
 ```
 curl -fsSL https://raw.githubusercontent.com/pressess00/ClipToPixel-app/main/steamos.sh | bash
@@ -18,7 +27,11 @@ curl -fsSL https://raw.githubusercontent.com/pressess00/ClipToPixel-app/main/ste
 
 System raz poprosi o hasło, żeby dopuścić program do portu USB.
 
-**Nowe wersje** program znajduje sam. Instaluje je dopiero, gdy klikniesz. Sumy kontrolne plików są w [wersja.json](wersja.json).
+### Dobrze wiedzieć
+
+- Program startuje razem z komputerem i sam wykrywa ekran. Dysk CLIPTOPIXEL już się wtedy nie pokazuje.
+- Nowe wersje znajduje sam, instaluje je dopiero po kliknięciu. Sumy kontrolne są w [wersja.json](wersja.json).
+- Odinstalowanie na Windows: Ustawienia → Aplikacje → ClipToPixel.
 
 ## Obsługa
 
@@ -28,7 +41,7 @@ System raz poprosi o hasło, żeby dopuścić program do portu USB.
 | Przytrzymanie 1 s | następny motyw |
 | Przytrzymanie 4 s | obrót o 180° |
 
-Przyciski, motywy i generator własnych motywów są w programie: na Windows w ikonie przy zegarze, na SteamOS w ikonie na pulpicie.
+Przyciski i motywy zmieniasz w programie, który otwiera ikona ClipToPixel na pulpicie. Każdą zmianę przycisków można cofnąć.
 
 ## Budowa ekranu
 
@@ -43,4 +56,4 @@ Potrzebne są RP2040-Zero i ekran Waveshare 3,5" RPi LCD (A).
 | GP3 | 19 | | GP9 | 11 |
 | GP4 | 21 | | | |
 
-Pierwsze wgranie: przytrzymaj BOOT, podłącz USB i skopiuj [ClipToPixel_plytka.uf2](https://github.com/pressess00/ClipToPixel-app/raw/main/pobierz/ClipToPixel_plytka.uf2) na dysk RPI-RP2. Później wystarczy „Zaktualizuj płytkę” w programie.
+Nowa, pusta płytka: uruchom program, przytrzymaj guzik BOOT i podłącz USB. Program zobaczy pusty ekran i zaproponuje wgranie. Ręcznie: skopiuj [ClipToPixel_plytka.uf2](https://github.com/pressess00/ClipToPixel-app/raw/main/pobierz/ClipToPixel_plytka.uf2) na dysk RPI-RP2.
