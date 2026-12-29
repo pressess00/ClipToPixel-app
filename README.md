@@ -45,6 +45,19 @@ Skrypt sam rozpoznaje system: na Debianie instaluje nakładkę na serwer, na Ste
 - Ekran ze starszym programem dostanie nowy sam.
 - Komendy: `ekran` pokazuje stan, `sudo ekran aktualizuj` instaluje nową wersję, `sudo ekran usun` usuwa program.
 
+#### Serwery gier
+
+`sudo gry instaluj` pyta po kolei o Minecraft Java, Terrarię, Valheim, Quake 3 Arena i Unreal Tournament 2004. Zainstalowana gra dostaje przycisk na ekranie.
+
+- Stuknięcie włącza grę, drugie zapisuje świat i wyłącza. Gdy ktoś gra, trzeba stuknąć dwa razy.
+- Tablica pokazuje liczbę graczy, a przy małej ilości wolnego RAM gra się nie włączy.
+- Gry nie startują same. Działają na osobnym koncie bez uprawnień, a zapora wpuszcza tylko sieć domową i Tailscale.
+- Światy są w `/var/lib/gry`. Ich spójna kopia trafia co pół godziny do `/opt/m900/gry`, skąd zabiera ją `kopia`.
+- Quake 3 wymaga własnego pliku `pak0.pk3`. Wgraj go do swojego katalogu na serwerze przed instalacją.
+- `gry` pokazuje, co działa, adres i hasło do Valheima. `sudo gry wpisz minecraft op Nick` daje graczowi uprawnienia. Ponowne `sudo gry instaluj <gra>` ją aktualizuje.
+
+Pliki gier pobierają się z oficjalnych źródeł: Mojang, terraria.org, Steam, ioquake3.org i OldUnreal.
+
 Przyciski korzystają z komend `chmura` i `kopia` z `/usr/local/bin`. Dyski rozpoznaje po etykietach CHMURA i KOPIA.
 
 ### Dobrze wiedzieć
