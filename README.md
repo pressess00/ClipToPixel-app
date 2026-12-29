@@ -27,6 +27,26 @@ curl -fsSL https://raw.githubusercontent.com/pressess00/ClipToPixel-app/main/ste
 
 System raz poprosi o hasło, żeby dopuścić program do portu USB.
 
+### Serwer z Debianem
+
+Zaloguj się na serwer i wpisz:
+
+```
+wget -qO- https://raw.githubusercontent.com/pressess00/ClipToPixel-app/main/linux.sh | bash
+```
+
+Skrypt sam rozpoznaje system: na Debianie instaluje nakładkę na serwer, na Steam Decku zwykłą wersję.
+
+![Tablica serwera, przyciski i konsola](serwer.png)
+
+- **Tablica**: zajętość dysków, data ostatniej kopii, stan chmury (Nextcloud), adres IP, temperatura.
+- **Przyciski**: stuknij tablicę. Są tam `chmura start`, `chmura stop`, `kopia`, konsola i obracanie ekranu.
+- **Konsola**: podłącz klawiaturę USB i pisz. Pierwszy klawisz sam otwiera konsolę na ekranie, dotknięcie wraca do tablicy. W poziomie mieści się 60×20 znaków, w pionie 40×30. Logowanie i hasło są takie jak na monitorze.
+- Ekran ze starszym programem dostanie nowy sam.
+- Komendy: `ekran` pokazuje stan, `sudo ekran aktualizuj` instaluje nową wersję, `sudo ekran usun` usuwa program.
+
+Przyciski korzystają z komend `chmura` i `kopia` z `/usr/local/bin`. Dyski rozpoznaje po etykietach CHMURA i KOPIA.
+
 ### Dobrze wiedzieć
 
 - Program startuje razem z komputerem i sam wykrywa ekran. Dysk CLIPTOPIXEL już się wtedy nie pokazuje.
@@ -91,3 +111,7 @@ Potrzebne są RP2040-Zero i ekran Waveshare 3,5" RPi LCD (A).
 | GP4 | 21 | | | |
 
 Nowa, pusta płytka: uruchom program, przytrzymaj guzik BOOT i podłącz USB. Program zobaczy pusty ekran i zaproponuje wgranie. Ręcznie: skopiuj [ClipToPixel_plytka.uf2](https://github.com/pressess00/ClipToPixel-app/raw/main/pobierz/ClipToPixel_plytka.uf2) na dysk RPI-RP2.
+
+## Licencje
+
+Litery w konsoli: Terminus Font, © Dimitar Zhekov, licencja SIL Open Font License 1.1.
