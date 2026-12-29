@@ -47,16 +47,18 @@ Skrypt sam rozpoznaje system: na Debianie instaluje nakładkę na serwer, na Ste
 
 #### Serwery gier
 
-`sudo gry instaluj` pyta po kolei o Minecraft Java, Terrarię, Valheim, Quake 3 Arena i Unreal Tournament 2004. Zainstalowana gra dostaje przycisk na ekranie.
+`sudo gry instaluj` pyta po kolei o Minecraft Java, Terrarię, Valheim, Quake 3 Arena, Unreal Tournament 2004, Medal of Honor: Allied Assault i Soldata. Zainstalowana gra dostaje przycisk na ekranie.
 
 - Stuknięcie włącza grę, drugie zapisuje świat i wyłącza. Gdy ktoś gra, trzeba stuknąć dwa razy.
 - Tablica pokazuje liczbę graczy, a przy małej ilości wolnego RAM gra się nie włączy.
 - Gry nie startują same. Działają na osobnym koncie bez uprawnień, a zapora wpuszcza tylko sieć domową i Tailscale.
 - Światy są w `/var/lib/gry`. Ich spójna kopia trafia co pół godziny do `/opt/m900/gry`, skąd zabiera ją `kopia`.
 - Quake 3 wymaga własnego pliku `pak0.pk3`. Wgraj go do swojego katalogu na serwerze przed instalacją.
+- Medal of Honor: Allied Assault (sama podstawka, silnik OpenMoHAA) wymaga folderu `main` z własnej kopii gry. Skopiuj go do swojego katalogu na serwerze.
+- Soldat to wersja 1.7.1.1, ta sama co na Steamie. Ustawienia są w `/opt/gry/soldat/soldat.ini`.
 - `gry` pokazuje, co działa, adres i hasło do Valheima. `sudo gry wpisz minecraft op Nick` daje graczowi uprawnienia. Ponowne `sudo gry instaluj <gra>` ją aktualizuje.
 
-Pliki gier pobierają się z oficjalnych źródeł: Mojang, terraria.org, Steam, ioquake3.org i OldUnreal.
+Pliki gier pobierają się z oficjalnych źródeł: Mojang, terraria.org, Steam, ioquake3.org, OldUnreal, OpenMoHAA i soldat.pl.
 
 Przyciski korzystają z komend `chmura` i `kopia` z `/usr/local/bin`. Dyski rozpoznaje po etykietach CHMURA i KOPIA.
 
