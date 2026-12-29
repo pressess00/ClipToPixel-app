@@ -56,7 +56,7 @@ Skrypt sam rozpoznaje system: na Debianie instaluje nakładkę na serwer, na Ste
 - Quake 3 wymaga własnego pliku `pak0.pk3`. Wgraj go do swojego katalogu na serwerze przed instalacją.
 - Medal of Honor: Allied Assault (sama podstawka, silnik OpenMoHAA) wymaga folderu `main` z własnej kopii gry. Skopiuj go do swojego katalogu na serwerze.
 - Soldat to wersja 1.7.1.1, ta sama co na Steamie. Ustawienia są w `/opt/gry/soldat/soldat.ini`.
-- `gry` pokazuje, co działa, adres i hasło do Valheima. `sudo gry wpisz minecraft op Nick` daje graczowi uprawnienia. Ponowne `sudo gry instaluj <gra>` ją aktualizuje.
+- `sudo gry` pokazuje, co działa, adres i hasło do Valheima. `sudo gry wpisz minecraft op Nick` daje graczowi uprawnienia. Ponowne `sudo gry instaluj <gra>` ją aktualizuje.
 
 Pliki gier pobierają się z oficjalnych źródeł: Mojang, terraria.org, Steam, ioquake3.org, OldUnreal, OpenMoHAA i soldat.pl.
 
