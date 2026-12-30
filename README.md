@@ -55,9 +55,9 @@ Otwórz `http://ADRES-SERWERA:8090` w domu albo przez Tailscale i wpisz kod, kt�
 - Ekran ze starszym programem dostanie nowy sam.
 - Komendy: `ekran` pokazuje stan, `sudo ekran aktualizuj` instaluje nową wersję, `sudo ekran usun` usuwa program.
 
-### Blokada reklam
+#### Blokada reklam
 
-`sudo dodatki reklamy` instaluje [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) z polskimi listami i listą oszustw CERT Polska. Potem wskaż serwer jako DNS: w panelu Tailscale (adres `100.x`, także poza domem) albo w ustawieniach DHCP routera (adres domowy, cała sieć).
+`sudo dodatki reklamy` instaluje [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) z polskimi listami i listą oszustów CERT Polska. Potem wskaż serwer jako DNS: w panelu Tailscale (adres `100.x`, także poza domem) albo w ustawieniach DHCP routera (adres domowy, cała sieć).
 
 - Na ekranie pojawia się wiersz „Reklamy” i przycisk „Pauza reklam” na 10 minut. Jeśli masz już własny układ, dodaj je na stronie ustawień ekranu.
 - `sudo dodatki` pokazuje stan, `sudo dodatki reklamy haslo` login do statystyk na porcie 8053, `sudo dodatki reklamy usun` usuwa blokadę.
