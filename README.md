@@ -42,7 +42,15 @@ Skrypt sam rozpoznaje system: na Debianie instaluje nakładkę na serwer, na Ste
 - **Tablica**: zajętość dysków, data ostatniej kopii, stan chmury (Nextcloud), adres IP, temperatura.
 - **Przyciski**: stuknij tablicę. Są tam `chmura start`, `chmura stop`, `kopia`, konsola i obracanie ekranu.
 - **Adresy IP**: przycisk „Adresy IP” pokazuje przez minutę adresy serwera, porty usług i gier oraz urządzenia z sieci Tailscale. Strony zmieniają się same albo po kolejnym stuknięciu przycisku.
-- **Dom**: stany i przyciski urządzeń z Home Assistanta, który działa na tym samym serwerze. Najpierw dodaj urządzenia w Home Assistancie, potem wpisz `sudo ekran dom`, zaloguj się kontem Home Assistanta i wybierz, co pokazywać. Hasło nie jest zapisywane, na serwerze zostaje tylko klucz sesji. `sudo ekran dom wyloguj` go usuwa. Zamków i alarmu z ekranu nie da się przełączyć.
+- **Dom**: stany i przyciski urządzeń z Home Assistanta, który działa na tym samym serwerze. Zamków i alarmu z ekranu nie da się przełączyć.
+
+#### Układanie ekranu z telefonu
+
+Otwórz `http://ADRES-SERWERA:8090` w domu albo przez Tailscale i wpisz kod, który pokaże mały ekran. Na stronie widać żywy podgląd ekranu. Możesz dodawać kafelki, przeciągać je, zmieniać nazwy, ikony i kolory oraz połączyć Home Assistanta.
+
+- Układ jest zapisany na serwerze. Ekran sam pobiera zmiany, także po ponownym podłączeniu.
+- Hasło do Home Assistanta nie jest zapisywane, na serwerze zostaje tylko klucz sesji. `sudo ekran dom wyloguj` go usuwa.
+- Gdy ekran jest odłączony, kod pokaże `sudo ekran kod`.
 - **Konsola**: podłącz klawiaturę USB i pisz. Pierwszy klawisz sam otwiera konsolę na ekranie, dotknięcie wraca do tablicy. W poziomie mieści się 60×20 znaków, w pionie 40×30. Logowanie i hasło są takie jak na monitorze.
 - Ekran ze starszym programem dostanie nowy sam.
 - Komendy: `ekran` pokazuje stan, `sudo ekran aktualizuj` instaluje nową wersję, `sudo ekran usun` usuwa program.
