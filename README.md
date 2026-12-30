@@ -41,6 +41,7 @@ Skrypt sam rozpoznaje system: na Debianie instaluje nakładkę na serwer, na Ste
 
 - **Tablica**: zajętość dysków, data ostatniej kopii, stan chmury (Nextcloud), adres IP, temperatura.
 - **Przyciski**: stuknij tablicę. Są tam `chmura start`, `chmura stop`, `kopia`, konsola i obracanie ekranu.
+- **Adresy IP**: przycisk „Adresy IP” pokazuje przez minutę adresy serwera, porty usług i gier oraz urządzenia z sieci Tailscale. Strony zmieniają się same albo po kolejnym stuknięciu przycisku.
 - **Konsola**: podłącz klawiaturę USB i pisz. Pierwszy klawisz sam otwiera konsolę na ekranie, dotknięcie wraca do tablicy. W poziomie mieści się 60×20 znaków, w pionie 40×30. Logowanie i hasło są takie jak na monitorze.
 - Ekran ze starszym programem dostanie nowy sam.
 - Komendy: `ekran` pokazuje stan, `sudo ekran aktualizuj` instaluje nową wersję, `sudo ekran usun` usuwa program.
