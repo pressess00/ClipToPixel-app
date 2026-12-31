@@ -57,6 +57,10 @@ sudo bash dysk.sh
 - Dysku z Debianem i dysku na kopie zapasowe nie da się wybrać.
 - Wybrany dysk kasuje w całości, dopiero po wpisaniu `KASUJ`, a przy Windowsie `KASUJ WINDOWS`.
 
+#### Ściąga z komendami
+
+`help` na serwerze pokazuje komendy do ekranu, chmury, gier, sieci i aktualizacji. To samo pokazuje `pomoc`, przycisk „Pomoc” na małym ekranie oraz „Więcej”, „Komendy na serwer” w pilocie. `help cd` i inne zapytania z nazwą działają w bashu jak zwykle.
+
 #### Pilot w telefonie
 
 Otwórz `http://ADRES-SERWERA:8090` w domu albo przez Tailscale i wpisz kod, który pokaże mały ekran. Bez ekranu kod pokaże `sudo ekran kod`. Pilot pokazuje stan serwera i ma te same przyciski co mały ekran: gry, chmurę, kopię, pauzę reklam i urządzenia z Home Assistanta. Działa też w przeglądarce laptopa i telewizora.
