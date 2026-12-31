@@ -44,9 +44,17 @@ Skrypt sam rozpoznaje system: na Debianie instaluje nakładkę na serwer, na Ste
 - **Adresy IP**: przycisk „Adresy IP” pokazuje przez minutę adresy serwera, porty usług i gier oraz urządzenia z sieci Tailscale. Strony zmieniają się same albo po kolejnym stuknięciu przycisku.
 - **Dom**: stany i przyciski urządzeń z Home Assistanta, który działa na tym samym serwerze. Zamków i alarmu z ekranu nie da się przełączyć.
 
+#### Pilot w telefonie
+
+Otwórz `http://ADRES-SERWERA:8090` w domu albo przez Tailscale i wpisz kod, który pokaże mały ekran. Bez ekranu kod pokaże `sudo ekran kod`. Pilot pokazuje stan serwera i ma te same przyciski co mały ekran: gry, chmurę, kopię, pauzę reklam i urządzenia z Home Assistanta. Działa też w przeglądarce laptopa i telewizora.
+
+- Telefon wpisuje kod raz na rok, osobno dla adresu domowego i adresu z Tailscale.
+- Wyłączenie serwera i gry, w której ktoś jest, wymaga potwierdzenia.
+- Każdy, kto poda kod, może sterować serwerem. Nie dawaj go znajomym od gier.
+
 #### Układanie ekranu z telefonu
 
-Otwórz `http://ADRES-SERWERA:8090` w domu albo przez Tailscale i wpisz kod, który pokaże mały ekran. Na stronie widać żywy podgląd ekranu. Możesz dodawać kafelki, przeciągać je, zmieniać nazwy, ikony i kolory oraz połączyć Home Assistanta.
+W pilocie wybierz „Więcej”, a potem „Ułóż przyciski i stan”. Na stronie widać żywy podgląd ekranu. Możesz dodawać kafelki, przeciągać je, zmieniać nazwy, ikony i kolory oraz połączyć Home Assistanta.
 
 - Układ jest zapisany na serwerze. Ekran sam pobiera zmiany, także po ponownym podłączeniu.
 - Hasło do Home Assistanta nie jest zapisywane, na serwerze zostaje tylko klucz sesji. `sudo ekran dom wyloguj` go usuwa.
