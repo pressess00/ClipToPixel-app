@@ -57,6 +57,12 @@ sudo bash dysk.sh
 - Dysku z Debianem i dysku na kopie zapasowe nie da się wybrać.
 - Wybrany dysk kasuje w całości, dopiero po wpisaniu `KASUJ`, a przy Windowsie `KASUJ WINDOWS`.
 
+#### Wygaszacz
+
+Po 5 minutach bez dotyku na ekranie serwera zostaje sama godzina w ciemniejszym kolorze. Stuknięcie przywraca tablicę. Czas, rodzaj zegara, jasność i kolor zmienisz w pilocie: „Więcej”, „Ułóż przyciski i stan”, część „Wygaszacz”.
+
+Ciemniejsze są cyfry. Podświetlenie tego modułu świeci zawsze tak samo, bo połączenia z opisu poniżej nie mają linii do jego sterowania.
+
 #### Ściąga z komendami
 
 `help` na serwerze pokazuje komendy do ekranu, chmury, gier, sieci i aktualizacji. To samo pokazuje `pomoc`, przycisk „Pomoc” na małym ekranie oraz „Więcej”, „Komendy na serwer” w pilocie. `help cd` i inne zapytania z nazwą działają w bashu jak zwykle.
