@@ -44,6 +44,19 @@ Skrypt sam rozpoznaje system: na Debianie instaluje nakładkę na serwer, na Ste
 - **Adresy IP**: przycisk „Adresy IP” pokazuje przez minutę adresy serwera, porty usług i gier oraz urządzenia z sieci Tailscale. Strony zmieniają się same albo po kolejnym stuknięciu przycisku.
 - **Dom**: stany i przyciski urządzeń z Home Assistanta, który działa na tym samym serwerze. Zamków i alarmu z ekranu nie da się przełączyć.
 
+#### Dysk na chmurę
+
+`dysk.sh` pokazuje dyski w komputerze, mówi, co na nich jest, i przygotowuje wybrany na chmurę:
+
+```
+wget https://raw.githubusercontent.com/pressess00/ClipToPixel-app/main/dysk.sh
+sudo bash dysk.sh
+```
+
+- Gdy znajdzie Windowsa, ostrzega i proponuje pusty dysk. Windows może zostać.
+- Dysku z Debianem i dysku na kopie zapasowe nie da się wybrać.
+- Wybrany dysk kasuje w całości, dopiero po wpisaniu `KASUJ`, a przy Windowsie `KASUJ WINDOWS`.
+
 #### Pilot w telefonie
 
 Otwórz `http://ADRES-SERWERA:8090` w domu albo przez Tailscale i wpisz kod, który pokaże mały ekran. Bez ekranu kod pokaże `sudo ekran kod`. Pilot pokazuje stan serwera i ma te same przyciski co mały ekran: gry, chmurę, kopię, pauzę reklam i urządzenia z Home Assistanta. Działa też w przeglądarce laptopa i telewizora.
