@@ -69,7 +69,7 @@ Ciemniejsze są cyfry. Podświetlenie tego modułu świeci zawsze tak samo, bo p
 
 #### Kamera
 
-Przycisk „Kamera” na małym ekranie pokazuje obraz na żywo, do 8 klatek na sekundę. Dotknięcie zamyka podgląd, po 5 minutach zamyka się sam. W pilocie ten sam przycisk otwiera większy obraz. Kamerę podaje [go2rtc](https://github.com/AlexxIT/go2rtc) działające na tym samym serwerze (porty 1984 i 8554); gdy jest tam kamera, przycisk pojawia się sam. Jeśli kamerę dodasz później, wpisz `sudo ekran kamera`, a komenda doinstaluje `ffmpeg`. Obraz nie wychodzi poza dom i Tailscale.
+Przycisk „Kamera” na małym ekranie pokazuje obraz na żywo, do 8 klatek na sekundę. Dotknięcie zamyka podgląd, po 5 minutach zamyka się sam. Przytrzymanie palca obraca sam obraz o ćwierć obrotu, a tablica i przyciski zostają bez zmian. W pilocie ten sam przycisk otwiera większy obraz. Kamerę podaje [go2rtc](https://github.com/AlexxIT/go2rtc) działające na tym samym serwerze (porty 1984 i 8554); gdy jest tam kamera, przycisk pojawia się sam. Jeśli kamerę dodasz później, wpisz `sudo ekran kamera`, a komenda doinstaluje `ffmpeg`. Obraz nie wychodzi poza dom i Tailscale.
 
 #### Pilot w telefonie
 
